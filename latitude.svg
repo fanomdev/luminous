@@ -1,11 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
-  <rect width="1024" height="1024" fill="#050403"/>
-  <g transform="rotate(-25 512 512)">
-    <rect x="42" y="140" width="940" height="86" rx="43" fill="#F2C46B" fill-opacity="0.90"/>
-    <rect x="42" y="262" width="940" height="96" rx="48" fill="#F2C46B" fill-opacity="0.85"/>
-    <rect x="42" y="395" width="940" height="106" rx="53" fill="#F2C46B" fill-opacity="1.00"/>
-    <rect x="42" y="540" width="940" height="116" rx="58" fill="#F2C46B" fill-opacity="0.92"/>
-    <rect x="42" y="698" width="940" height="104" rx="52" fill="#F2C46B" fill-opacity="0.85"/>
-    <rect x="42" y="842" width="940" height="86" rx="43" fill="#F2C46B" fill-opacity="0.70"/>
-  </g>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#1B1035"/><stop offset="1" stop-color="#5B2FC9"/>
+  </linearGradient></defs>
+  <rect width="1024" height="1024" fill="url(#g)"/>
+  <path fill="#FFFFFF" d="M660.88,493.72L922.00,512.00L660.88,530.28ZM630.20,604.35L801.91,801.91L604.35,630.20ZM530.28,660.88L512.00,922.00L493.72,660.88ZM419.65,630.20L222.09,801.91L393.80,604.35ZM363.12,530.28L102.00,512.00L363.12,493.72ZM393.80,419.65L222.09,222.09L419.65,393.80ZM493.72,363.12L512.00,102.00L530.28,363.12ZM604.35,393.80L801.91,222.09L630.20,419.65ZM512.00,407.00A105.00,105.00 0 0,1 512.00,617.00A105.00,105.00 0 0,1 512.00,407.00Z"/>
 </svg>
